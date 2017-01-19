@@ -1,5 +1,5 @@
-Welcome to the Caffe_install wiki
-#1
+Ubuntu 14.04
+#
 ##1
 #2
 #3
