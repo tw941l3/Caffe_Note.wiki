@@ -1,1 +1,1 @@
-**測試 MNIST**
+**Test MNIST**
