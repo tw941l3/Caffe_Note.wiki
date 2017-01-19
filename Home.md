@@ -1,5 +1,21 @@
-# **Install Caffe Ubuntu 14.04 in Oracle VM VirtualBox**
+# **Install Caffe Ubuntu 14.04**
 ***
+### **安裝 CUDA Toolkit**
+下載 [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit)
+* `sudo dpkg -i "filename"`
+* `sudo apt-get update`
+* `sudo apt-get install cuda`
+* `sudo reboot`
+
+### **安裝 cuDNN**
+下載 [cuDNN](https://developer.nvidia.com/cudnn)
+* `tar -xzvf "filename"`
+* `sudo cp cuda/lib64/lib* /usr/local/cuda/lib64/`
+* `sudo cp cuda/include/cudnn.h /usr/local/cuda/include/`
+* `sudo cp cuda/lib64/lib* /usr/local/cuda-8.0/lib64/`
+* `sudo cp cuda/include/cudnn.h /usr/local/cuda-8.0/include/`
+* `echo 'export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc`
+* `echo 'export LD_LIBRARY_PATH=/usr/local/cuda-8.0/lib64:$LD_LIBRARY_PATH' >> ~/.bashrc`
 
 ### **安裝環境**
 *  `sudo apt-get install -y build-essential`
