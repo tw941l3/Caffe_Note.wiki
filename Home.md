@@ -44,6 +44,18 @@
   `PYTHON_INCLUDE := /usr/include/python2.7 \
 		/usr/local/lib/python2.7/dist-packages/numpy/core/include`
 
+ `# WITH_PYTHON_LAYER := 1` > > >   `WITH_PYTHON_LAYER := 1`
+
+ 使用 CPU
+
+ `# CPU_ONLY := 1` > > >  `CPU_ONLY := 1`
+
+ 使用 GPU
+
+ `CPU_ONLY := 1` > > >  `USE_CUDNN := 1`
+
+ `CUDA_DIR := /usr/local/cuda` > > >  `CUDA_DIR := /usr/local/cuda-8.0`
+
 ### **編譯 Caffe**
 * `make all -j $(($(nproc) + 1))`
 * `make test -j $(($(nproc) + 1))`
@@ -51,7 +63,7 @@
 * `make pycaffe -j $(($(nproc) + 1))`
 * `make distribute -j $(($(nproc) + 1))`
 
-### **新增環境變數**
+### **新增 Python 環境變數**
 * `echo 'export PYTHONPATH=/xxx/xxx/caffe/python:$PYTHONPATH' >> ~/.bashrc`
 
 ### **重新啟動終端機**
