@@ -19,3 +19,25 @@
 ### **修改 Caffe Makefile.config**
 * `cp Makefile.config.example Makefile.config`
 * `gedit Makefile.config`
+
+ `PYTHON_INCLUDE := /usr/include/python2.7 \
+		/usr/lib/python2.7/dist-packages/numpy/core/include`
+
+ 修改為
+
+  `PYTHON_INCLUDE := /usr/include/python2.7 \
+		/usr/local/lib/python2.7/dist-packages/numpy/core/include`
+
+### **編譯 Caffe**
+* `make all -j $(($(nproc) + 1))`
+* `make test -j $(($(nproc) + 1))`
+* `make runtest -j $(($(nproc) + 1))`
+* `make pycaffe -j $(($(nproc) + 1))`
+* `make distribute -j $(($(nproc) + 1))`
+
+### **新增環境變數**
+* `echo 'export PYTHONPATH=/xxx/xxx/caffe/python:$PYTHONPATH' >> ~/.bashrc`
+
+### **重新啟動終端機**
+* `python`
+* > > > `import caffe`
